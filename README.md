@@ -4,7 +4,7 @@ An AI-powered Recruitment Management Platform built with **Node.js**, **Express.
 
 PeakHire is a production-style backend REST API that helps recruiters and candidates manage the complete hiring process—from authentication to job posting, applications, interviews, offer letters, notifications, and AI-powered resume analysis.
 
-> **Status:** ✅ Backend Completed | 🚧 Frontend Coming Soon
+
 
 ---
 
